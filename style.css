@@ -1,0 +1,255 @@
+/* === ALGEMENE RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f8ff; 
+}
+
+/* === NAVIGATIEBALK === */
+.NavigatieBalk {
+  height: 90px;
+  width: 100%;
+  background-color: #1a202c;
+  display: flex;
+  align-items: center;
+  padding: 0 40px;
+  gap: 30px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.Logo {
+  height: 60px;
+  width: 60px;
+  border: 2px solid white;
+  border-radius: 50%;
+  background-color: white;
+  background-image: url('Naamloos.jpg');
+  background-size: cover;
+  background-position: center;
+  animation: draaien 2s linear infinite; 
+}
+
+.navitem {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  color: white;
+  transition: background-color .2s ease;
+}
+
+.navitem:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* === HERO SECTIE (.Welkom) === */
+.Welkom {
+  min-height: calc(100vh - 90px); 
+  width: 100%;
+  margin: 0;
+  background: linear-gradient(135deg, #004080, #002040); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+  color: #e0ecff;
+  font-weight: 300;
+  max-width: 600px;
+  margin: 0 auto 2.5rem auto;
+}
+
+/* === HERO KNOPPEN === */
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hero-buttons .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 160px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  transition: transform .2s ease, box-shadow .2s ease;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+}
+
+.hero-buttons .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 26px rgba(0,0,0,0.18);
+}
+
+.hero-buttons .btn:active {
+  transform: translateY(-1px);
+}
+
+.hero-buttons .btn.primary {
+  background: linear-gradient(90deg, #ff5f6d 0%, #ffc371 25%, #47b39c 50%, #6a5acd 75%, #ff5f6d 100%);
+  background-size: 200% 200%;
+  color: white;
+  animation: gradientShift 4s linear infinite;
+}
+
+.hero-buttons .btn.secondary {
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.hero-buttons .btn.secondary:hover {
+   background: rgba(255,255,255,0.2);
+}
+
+/* === ANIMATIES === */
+@keyframes gradientShift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes draaien {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* === STIJLEN VOOR REGISTREER PAGINA === */
+.Registreer button {
+  background: linear-gradient(90deg, #ff5f6d 0%, #ffc371 25%, #47b39c 50%, #6a5acd 75%, #ff5f6d 100%);
+  background-size: 200% 200%;
+  color: white;
+  animation: gradientShift 4s linear infinite;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.14);
+  transition: transform .14s ease, box-shadow .14s ease;
+  width: 100%;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.Registreer button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 40px rgba(0,0,0,0.22);
+}
+
+.Registreer {
+  max-width: 400px;
+  background-color: white;
+  padding: 30px;
+  margin: 50px auto;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.Registreer h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #004080;
+}
+
+.Registreer label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #333;
+}
+
+.Registreer input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Registreer input[type="text"]:focus {
+  border-color: #004080;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 64, 128, 0.3);
+}
+
+/* === STIJLEN VOOR DATA PAGINA (TABEL) === */
+table {
+  width: 90%;
+  max-width: 800px;
+  margin: 40px auto;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+table th, table td {
+  padding: 15px 20px;
+  text-align: left;
+}
+
+table th {
+  background-color: #004080;
+  color: white;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+table tr:nth-child(even) {
+  background-color: #f4f8ff;
+}
+
+table tr:hover {
+  background-color: #e0ecff;
+  transition: background-color 0.3s ease;
+}
+
+/* === AANPASSINGEN VOOR MOBIEL === */
+@media (max-width: 500px) {
+  .Registreer {
+    margin: 20px;
+    padding: 20px;
+  }
+  
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+}
